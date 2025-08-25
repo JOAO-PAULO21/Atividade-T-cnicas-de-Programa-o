@@ -1,0 +1,31 @@
+
+h1{
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+    font-family: sans-serif;
+    text-align: center;
+}
+h2{
+   color: rgb(255, 255, 255);
+    font-size: 19px;
+    text-align: center;
+
+    font-family: 'Gill Sans' sans-serif; 
+}
+body{
+    background-color: rgb(51, 53, 53);
+}
+
+.img-page{
+border-radius: 5%;
+justify-content: center;
+align-items: center;
+
+}
+h4{
+    color: rgb(255, 255, 255);
+    font-size: 19px;
+    font-family:'Franklin Gothic Medium', sans-serif; 
+
+}
+
